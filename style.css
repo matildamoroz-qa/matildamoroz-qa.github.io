@@ -104,7 +104,8 @@ a:hover {
 
 .header__avatar {
   border-radius: 50%;
-  width: 30%; height: 30%;
+  width: 20%; height: 20%;
+  margin-top: 60px;
 }
 
 /* Медиа query для десктопов, срабатывает при достижении 1440px  */
